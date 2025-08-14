@@ -1,2 +1,3 @@
 # bookbot
-First Python project CLI word and character counter
+
+BookBot is my first [Boot.dev](https://www.boot.dev) project!
